@@ -1,0 +1,1312 @@
+[
+  {
+    "source": "/curiosidades/como-hacer-papas-fritas-congeladas-en-la-freidora-de-aire/",
+    "destination": "/guias-y-tiempos/papas-fritas-congeladas-freidora-de-aire/",
+    "reason": "Commercial/guide article relocated from /curiosidades/ with 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/como-se-llama-el-papel-para-la-freidora-de-aire/",
+    "destination": "/accesorios/papel-pergamino-freidora-de-aire/",
+    "reason": "Commercial/guide article relocated from /curiosidades/ with 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/como-se-puede-danar-la-freidora-de-aire/",
+    "destination": "/curiosidades/cuanto-es-la-vida-util-de-una-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-empanadas-argentinas-usando-freidora-de-aire/",
+    "destination": "/recetas/empanadas-argentinas-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/cual-es-el-consumo-de-luz-de-una-freidora-de-aire/",
+    "destination": "/curiosidades/cuanto-gastan-las-freidoras-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/cual-es-la-freidora-de-aire-que-consume-menos-luz/",
+    "destination": "/freidoras-de-aire/freidoras-de-aire-bajo-consumo/",
+    "reason": "Commercial/guide article relocated from /curiosidades/ with 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-churros-espanoles-usando-freidora-de-aire/",
+    "destination": "/recetas/churros-en-freidora-de-aire/",
+    "reason": "Verbose recipe slug cleaned with 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/cual-es-la-mejor-marca-en-freidoras-de-aire/",
+    "destination": "/comparativas/mejores-marcas-freidoras-de-aire/",
+    "reason": "Commercial/guide article relocated from /curiosidades/ with 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-samosas-indias-usando-freidora-de-aire/",
+    "destination": "/recetas/receta-de-samosas-de-verduras-usando-freidora-de-aire/",
+    "reason": "Duplicate dish recipe consolidated into master recipe"
+  },
+  {
+    "source": "/curiosidades/cuales-son-las-mejores-freidoras-de-aire/",
+    "destination": "/freidoras-de-aire/mejores-freidoras-de-aire/",
+    "reason": "Commercial/guide article relocated from /curiosidades/ with 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/cuantas-veces-al-dia-se-puede-usar-una-freidora-de-aire/",
+    "destination": "/curiosidades/cuanto-es-la-vida-util-de-una-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/cuanto-es-el-consumo-de-luz-de-una-freidora-de-aire/",
+    "destination": "/curiosidades/cuanto-gastan-las-freidoras-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-spring-rolls-vietnamitas-usando-freidora-de-aire/",
+    "destination": "/recetas/receta-de-rollitos-primavera-usando-freidora-de-aire/",
+    "reason": "Duplicate dish recipe consolidated into master recipe"
+  },
+  {
+    "source": "/curiosidades/cuanto-gastan-de-luz-las-freidoras-de-aire/",
+    "destination": "/curiosidades/cuanto-gastan-las-freidoras-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-pollo-frito-estadounidense-usando-freidora-de-aire/",
+    "destination": "/recetas/pollo-frito-estadounidense-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/cuanto-tiempo-dura-una-freidora-de-aire/",
+    "destination": "/curiosidades/cuanto-es-la-vida-util-de-una-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/cuanto-tiempo-se-puede-usar-la-freidora-de-aire/",
+    "destination": "/curiosidades/cuanto-es-la-vida-util-de-una-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/cuantos-litros-freidora-de-aire-para-2-personas/",
+    "destination": "/freidoras-de-aire/freidora-de-aire-2-personas/",
+    "reason": "Commercial/guide article relocated from /curiosidades/ with 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/donde-poner-la-freidora-de-aire-en-la-cocina/",
+    "destination": "/curiosidades/donde-se-puede-poner-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/donde-se-le-pone-aceite-a-la-freidora-de-aire/",
+    "destination": "/curiosidades/que-tipo-de-aceite-se-usa-en-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/por-que-no-es-bueno-la-freidora-de-aire/",
+    "destination": "/curiosidades/que-tan-saludable-es-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-alimentos-no-cocinar-en-freidora-de-aire/",
+    "destination": "/curiosidades/que-pasa-si-meto-plastico-a-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-arepas-venezolanas-usando-freidora-de-aire/",
+    "destination": "/recetas/arepas-venezolanas-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-alimentos-no-meter-en-freidora-de-aire/",
+    "destination": "/curiosidades/que-pasa-si-meto-plastico-a-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-contraindicaciones-tiene-una-freidora-de-aire/",
+    "destination": "/curiosidades/que-tan-saludable-es-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-debo-tener-en-cuenta-al-comprar-una-freidora-de-aire/",
+    "destination": "/curiosidades/que-tan-recomendable-es-comprar-una-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-desventajas-tiene-la-freidora-de-aire/",
+    "destination": "/curiosidades/que-tan-saludable-es-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-efectos-tiene-la-freidora-de-aire/",
+    "destination": "/curiosidades/que-tan-saludable-es-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-calamares-fritos-usando-freidora-de-aire/",
+    "destination": "/recetas/calamares-fritos-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-efectos-tiene-la-freidora-de-aire-2/",
+    "destination": "/curiosidades/que-tan-saludable-es-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-es-importante-a-la-hora-de-comprar-una-freidora-de-aire/",
+    "destination": "/curiosidades/que-tan-recomendable-es-comprar-una-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-es-lo-bueno-de-la-freidora-de-aire/",
+    "destination": "/curiosidades/que-tan-saludable-es-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-es-lo-que-mas-se-dana-en-una-freidora-de-aire/",
+    "destination": "/curiosidades/cuanto-es-la-vida-util-de-una-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-es-mas-malo-el-microondas-o-la-freidora-de-aire/",
+    "destination": "/curiosidades/que-tan-saludable-es-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-es-mas-sano-horno-o-freidora-de-aire/",
+    "destination": "/curiosidades/que-gasta-mas-luz-el-horno-o-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-freidora-es-mas-sana/",
+    "destination": "/freidoras-de-aire/freidoras-de-aire-sin-teflon-ni-pfas/",
+    "reason": "Commercial/guide article relocated from /curiosidades/ with 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-gasta-mas-airfryer-o-microondas/",
+    "destination": "/curiosidades/cuanto-gastan-las-freidoras-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-churros-con-chocolate-usando-freidora-de-aire/",
+    "destination": "/recetas/churros-en-freidora-de-aire/",
+    "reason": "Duplicate dish recipe consolidated into master recipe"
+  },
+  {
+    "source": "/curiosidades/que-gasta-mas-electricidad-el-horno-o-la-freidora-de-aire/",
+    "destination": "/curiosidades/que-gasta-mas-luz-el-horno-o-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-gasta-una-freidora-de-aire/",
+    "destination": "/curiosidades/cuanto-gastan-las-freidoras-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-hay-que-tener-en-cuenta-para-comprar-una-freidora-de-aire/",
+    "destination": "/curiosidades/que-tan-recomendable-es-comprar-una-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-jalapeno-poppers-usando-freidora-de-aire/",
+    "destination": "/recetas/jalapeno-poppers-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-material-no-se-puede-meter-a-la-freidora-de-aire/",
+    "destination": "/curiosidades/que-pasa-si-meto-plastico-a-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-material-no-se-puede-meter-en-el-air-fryer/",
+    "destination": "/curiosidades/que-pasa-si-meto-plastico-a-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-no-se-puede-poner-en-la-freidora-de-aire/",
+    "destination": "/curiosidades/que-pasa-si-meto-plastico-a-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-fritos-de-yuca-usando-freidora-de-aire/",
+    "destination": "/recetas/fritos-de-yuca-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-pasa-si-meto-un-plato-a-la-freidora-de-aire/",
+    "destination": "/curiosidades/que-pasa-si-meto-plastico-a-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-pasa-si-no-pongo-aceite-en-la-freidora-de-aire/",
+    "destination": "/curiosidades/que-tipo-de-aceite-se-usa-en-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-precio-tienen-las-freidoras-de-aire/",
+    "destination": "/curiosidades/que-tan-recomendable-es-comprar-una-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-empanadas-de-carne-usando-freidora-de-aire/",
+    "destination": "/recetas/receta-de-empanadas-de-carne-y-huevo-usando-freidora-de-aire/",
+    "reason": "Duplicate dish recipe consolidated into master recipe"
+  },
+  {
+    "source": "/curiosidades/que-puede-danar-la-freidora-de-aire/",
+    "destination": "/curiosidades/cuanto-es-la-vida-util-de-una-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-riesgos-tiene-la-freidora-de-aire/",
+    "destination": "/curiosidades/que-tan-saludable-es-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-nuggets-de-pescado-usando-freidora-de-aire/",
+    "destination": "/recetas/nuggets-de-pescado-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-se-le-pone-a-la-freidora-de-aire-para-que-no-se-pegue/",
+    "destination": "/accesorios/papel-pergamino-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-papas-rellenas-usando-freidora-de-aire/",
+    "destination": "/recetas/papas-rellenas-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-tal-es-la-freidora-de-aire-para-la-salud/",
+    "destination": "/curiosidades/que-tan-saludable-es-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-tan-bueno-es-cocinar-en-freidoras-de-aire/",
+    "destination": "/curiosidades/que-tan-saludable-es-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-fritos-de-bacalao-usando-freidora-de-aire/",
+    "destination": "/recetas/fritos-de-bacalao-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-tan-sana-es-la-freidora-de-aire/",
+    "destination": "/curiosidades/que-tan-saludable-es-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-alitas-de-pollo-usando-freidora-de-aire/",
+    "destination": "/recetas/alitas-de-pollo-en-freidora-de-aire/",
+    "reason": "Verbose recipe slug cleaned with 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-tan-sano-es-comer-en-freidora-de-aire/",
+    "destination": "/curiosidades/que-tan-saludable-es-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-pasa-si-no-pongo-papel-en-la-freidora-de-aire/",
+    "destination": "/accesorios/papel-pergamino-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-tipo-de-moldes-se-pueden-meter-a-la-freidora-de-aire/",
+    "destination": "/accesorios/mejores-moldes-freidora-de-aire/",
+    "reason": "Commercial/guide article relocated from /curiosidades/ with 1-hop 301"
+  },
+  {
+    "source": "/curiosidades/que-ventajas-tienen-las-freidoras-de-aire/",
+    "destination": "/curiosidades/que-tan-saludable-es-la-freidora-de-aire/",
+    "reason": "Cannibalized /curiosidades/ query consolidated via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-patacones-colombianos-usando-freidora-de-aire/",
+    "destination": "/recetas/patacones-colombianos-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-corndogs-estadounidenses-usando-freidora-de-aire/",
+    "destination": "/recetas/corndogs-estadounidenses-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-dumplings-chinos-usando-freidora-de-aire/",
+    "destination": "/recetas/receta-de-gyozas-japonesas-usando-freidora-de-aire/",
+    "reason": "Duplicate dish recipe consolidated into master recipe"
+  },
+  {
+    "source": "/recetas/receta-de-bunuelos-de-viento-usando-freidora-de-aire/",
+    "destination": "/recetas/bunuelos-de-viento-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-tempura-japonesa-usando-freidora-de-aire/",
+    "destination": "/recetas/tempura-japonesa-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-falafel-israeli-usando-freidora-de-aire/",
+    "destination": "/recetas/falafel-israeli-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-polenta-frita-usando-freidora-de-aire/",
+    "destination": "/recetas/polenta-frita-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-fritos-de-maiz-usando-freidora-de-aire/",
+    "destination": "/recetas/fritos-de-maiz-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-lumpia-filipina-usando-freidora-de-aire/",
+    "destination": "/recetas/lumpia-filipina-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-pasteles-de-carne-usando-freidora-de-aire/",
+    "destination": "/recetas/receta-de-empanadas-de-carne-y-huevo-usando-freidora-de-aire/",
+    "reason": "Duplicate dish recipe consolidated into master recipe"
+  },
+  {
+    "source": "/recetas/receta-de-mac-and-cheese-bites-usando-freidora-de-aire/",
+    "destination": "/recetas/mac-and-cheese-bites-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-boneless-wings-usando-freidora-de-aire/",
+    "destination": "/recetas/alitas-de-pollo-en-freidora-de-aire/",
+    "reason": "Duplicate dish recipe consolidated into master recipe"
+  },
+  {
+    "source": "/recetas/receta-de-churros-rellenos-usando-freidora-de-aire/",
+    "destination": "/recetas/churros-en-freidora-de-aire/",
+    "reason": "Duplicate dish recipe consolidated into master recipe"
+  },
+  {
+    "source": "/recetas/receta-de-croquetas-espanolas-usando-freidora-de-aire/",
+    "destination": "/recetas/croquetas-en-freidora-de-aire/",
+    "reason": "Duplicate dish recipe consolidated into master recipe"
+  },
+  {
+    "source": "/recetas/receta-de-chips-de-manzana-usando-freidora-de-aire/",
+    "destination": "/recetas/chips-de-manzana-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-mozzarella-sticks-usando-freidora-de-aire/",
+    "destination": "/recetas/mozzarella-sticks-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-fish-and-chips-britanico-usando-freidora-de-aire/",
+    "destination": "/recetas/fish-and-chips-britanico-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-tacos-dorados-mexicanos-usando-freidora-de-aire/",
+    "destination": "/recetas/tacos-dorados-en-freidora-de-aire/",
+    "reason": "Verbose recipe slug cleaned with 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-brochetas-de-pollo-usando-freidora-de-aire/",
+    "destination": "/recetas/brochetas-de-pollo-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-croquetas-de-jamon-usando-freidora-de-aire/",
+    "destination": "/recetas/croquetas-en-freidora-de-aire/",
+    "reason": "Verbose recipe slug cleaned with 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-fritos-de-calabacin-usando-freidora-de-aire/",
+    "destination": "/recetas/fritos-de-calabacin-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-patatas-bravas-espanolas-usando-freidora-de-aire/",
+    "destination": "/recetas/patatas-bravas-espanolas-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-empanadas-de-pollo-usando-freidora-de-aire/",
+    "destination": "/recetas/receta-de-empanadas-de-pollo-y-cebolla-usando-freidora-de-aire/",
+    "reason": "Duplicate dish recipe consolidated into master recipe"
+  },
+  {
+    "source": "/recetas/receta-de-fritos-de-platano-usando-freidora-de-aire/",
+    "destination": "/recetas/receta-de-platanos-fritos-caribenos-usando-freidora-de-aire/",
+    "reason": "Duplicate dish recipe consolidated into master recipe"
+  },
+  {
+    "source": "/recetas/receta-de-empanadas-de-espinacas-usando-freidora-de-aire/",
+    "destination": "/recetas/empanadas-de-espinacas-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-empanadas-gallegas-usando-freidora-de-aire/",
+    "destination": "/recetas/empanadas-gallegas-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-empanadas-de-jamon-y-queso-usando-freidora-de-aire/",
+    "destination": "/recetas/empanadas-de-jamon-y-queso-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-empanadas-de-cebolla-y-queso-usando-freidora-de-aire/",
+    "destination": "/recetas/receta-de-empanadas-de-queso-usando-freidora-de-aire/",
+    "reason": "Duplicate dish recipe consolidated into master recipe"
+  },
+  {
+    "source": "/recetas/receta-de-bunuelos-colombianos-usando-freidora-de-aire/",
+    "destination": "/recetas/bunuelos-colombianos-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-quesadillas-fritas-usando-freidora-de-aire/",
+    "destination": "/recetas/quesadillas-fritas-en-freidora-de-aire/",
+    "reason": "Unique dish recipe slug shortened via 1-hop 301"
+  },
+  {
+    "source": "/recetas/receta-de-taquitos-fritos-usando-freidora-de-aire/",
+    "destination": "/recetas/tacos-dorados-en-freidora-de-aire/",
+    "reason": "Duplicate dish recipe consolidated into master recipe"
+  },
+  {
+    "source": "/resenas/la-mejor-freidora-de-aire-horno-freidora-de-aire-chefman-6-en-1/",
+    "destination": "/comparativas/horno-freidora-de-aire-chefman-6-en-1/",
+    "reason": "Clean verbose review slug into /comparativas/"
+  },
+  {
+    "source": "/resenas/la-mejor-freidora-de-aire-nuwave-freidora-de-aire-10-en-1/",
+    "destination": "/comparativas/nuwave-freidora-de-aire-10-en-1/",
+    "reason": "Clean verbose review slug into /comparativas/"
+  },
+  {
+    "source": "/resenas/descubre-la-freidora-de-aire-digital-kalorik-la-revolucion-en-tu-cocina/",
+    "destination": "/comparativas/freidora-de-aire-digital-kalorik/",
+    "reason": "Clean verbose review slug into /comparativas/"
+  },
+  {
+    "source": "/resenas/descubre-la-freidora-de-aire-dash-innovacion-y-sabor-en-tu-cocina/",
+    "destination": "/comparativas/freidora-de-aire-dash/",
+    "reason": "Clean verbose review slug into /comparativas/"
+  },
+  {
+    "source": "/trucos/como-lograr-frituras-crujientes-sin-aceite-en-la-freidora-de-aire/",
+    "destination": "/guias-y-tiempos/como-lograr-textura-crujiente-freidora-de-aire/",
+    "reason": "Clean technique guide migrated via 301"
+  },
+  {
+    "source": "/mantenimiento/como-limpiar-tu-freidora-de-aire-sin-danarla/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Clean maintenance pillar migrated via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/mi-freidora-no-calienta-posibles-causas-y-soluciones/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Clean troubleshooting guide migrated with 1-hop 301"
+  },
+  {
+    "source": "/accesorios/cestas-adicionales-para-freidora-de-aire-ventajas-y-usos/",
+    "destination": "/accesorios/cestas-recambio-extraibles-freidora-de-aire/",
+    "reason": "Clean accessory buying guide migrated via 301"
+  },
+  {
+    "source": "/recetas/como-hacer-papas-crocantes-sin-aceite-en-freidora-de-aire/",
+    "destination": "/recetas/papas-crocantes-en-freidora-de-aire/",
+    "reason": "Standalone recipe cleaned with 1-hop 301"
+  },
+  {
+    "source": "/trucos/errores-comunes-al-usar-una-freidora-de-aire-por-primera-vez/",
+    "destination": "/guias-y-tiempos/errores-comunes-usar-freidora-de-aire/",
+    "reason": "Clean technique guide migrated via 301"
+  },
+  {
+    "source": "/recetas/receta-de-pollo-al-limon-en-freidora-de-aire-facil-y-saludable/",
+    "destination": "/recetas/pollo-en-freidora-de-aire/",
+    "reason": "Verbose recipe slug cleaned with 1-hop 301"
+  },
+  {
+    "source": "/mantenimiento/que-hacer-si-tu-freidora-tiene-mal-olor/",
+    "destination": "/limpieza-y-mantenimiento/quitar-mal-olor-freidora-de-aire/",
+    "reason": "Clean maintenance pillar migrated via 301"
+  },
+  {
+    "source": "/trucos/cuanto-tiempo-cocinar-papas-en-la-freidora-de-aire/",
+    "destination": "/guias-y-tiempos/tiempo-temperatura-papas-freidora-de-aire/",
+    "reason": "Clean technique guide migrated via 301"
+  },
+  {
+    "source": "/accesorios/moldes-ideales-para-postres-en-freidora-de-aire/",
+    "destination": "/accesorios/mejores-moldes-freidora-de-aire/",
+    "reason": "Overlapping accessory guide merged via 301"
+  },
+  {
+    "source": "/recetas/tortilla-de-verduras-en-freidora-de-aire-sin-aceite/",
+    "destination": "/recetas/tortilla-de-verduras-en-freidora-de-aire/",
+    "reason": "Standalone recipe cleaned with 1-hop 301"
+  },
+  {
+    "source": "/mantenimiento/consejos-para-prolongar-la-vida-util-de-tu-freidora-de-aire/",
+    "destination": "/curiosidades/cuanto-es-la-vida-util-de-una-freidora-de-aire/",
+    "reason": "Overlapping cleaning article merged via 301"
+  },
+  {
+    "source": "/trucos/trucos-para-evitar-que-la-comida-se-pegue-en-la-freidora-de-aire/",
+    "destination": "/guias-y-tiempos/errores-comunes-usar-freidora-de-aire/",
+    "reason": "Overlapping tip merged via 301"
+  },
+  {
+    "source": "/recetas/como-preparar-pescado-al-vapor-en-freidora-de-aire/",
+    "destination": "/recetas/pescado-al-vapor-en-freidora-de-aire/",
+    "reason": "Standalone recipe cleaned with 1-hop 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-que-hace-mucho-ruido-como-solucionarlo/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-hace-mucho-ruido/",
+    "reason": "Clean troubleshooting guide migrated with 1-hop 301"
+  },
+  {
+    "source": "/trucos/consejos-para-distribuir-bien-los-alimentos-en-la-cesta-de-la-freidora/",
+    "destination": "/guias-y-tiempos/errores-comunes-usar-freidora-de-aire/",
+    "reason": "Overlapping tip merged via 301"
+  },
+  {
+    "source": "/mantenimiento/pasos-para-limpiar-la-canasta-de-una-freidora-de-aire/",
+    "destination": "/limpieza-y-mantenimiento/limpiar-cesta-antiadherente-freidora-de-aire/",
+    "reason": "Overlapping cleaning article merged via 301"
+  },
+  {
+    "source": "/recetas/rollitos-de-primavera-bajos-en-grasa-con-freidora-de-aire/",
+    "destination": "/recetas/receta-de-rollitos-primavera-usando-freidora-de-aire/",
+    "reason": "Duplicate spring rolls recipe merged via 301"
+  },
+  {
+    "source": "/trucos/como-evitar-el-humo-en-la-freidora-de-aire-al-cocinar/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-echa-humo/",
+    "reason": "Overlapping tip merged via 301"
+  },
+  {
+    "source": "/accesorios/papel-especial-para-freidora-de-aire-cuando-usarlo/",
+    "destination": "/accesorios/papel-pergamino-freidora-de-aire/",
+    "reason": "Overlapping accessory guide merged via 301"
+  },
+  {
+    "source": "/mantenimiento/que-productos-usar-para-limpiar-una-freidora-sin-danarla/",
+    "destination": "/limpieza-y-mantenimiento/productos-seguros-limpiar-freidora-de-aire/",
+    "reason": "Clean maintenance pillar migrated via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/que-hacer-si-tu-freidora-de-aire-huele-a-quemado/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-huele-a-quemado/",
+    "reason": "Clean troubleshooting guide migrated with 1-hop 301"
+  },
+  {
+    "source": "/trucos/que-hacer-si-los-alimentos-no-quedan-crujientes-en-la-freidora/",
+    "destination": "/guias-y-tiempos/como-lograr-textura-crujiente-freidora-de-aire/",
+    "reason": "Overlapping tip merged via 301"
+  },
+  {
+    "source": "/recetas/pan-de-platano-saludable-hecho-en-freidora-de-aire/",
+    "destination": "/recetas/receta-de-platanos-fritos-caribenos-usando-freidora-de-aire/",
+    "reason": "Duplicate plantain clone merged via 301"
+  },
+  {
+    "source": "/mantenimiento/como-eliminar-residuos-de-comida-en-la-freidora-de-aire/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Overlapping cleaning article merged via 301"
+  },
+  {
+    "source": "/trucos/trucos-para-recalentar-comida-en-freidora-de-aire-sin-resecarla/",
+    "destination": "/guias-y-tiempos/recalentar-comida-freidora-de-aire/",
+    "reason": "Clean technique guide migrated via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/la-pantalla-tactil-de-mi-freidora-no-responde-solucion-paso-a-paso/",
+    "destination": "/limpieza-y-mantenimiento/pantalla-tactil-freidora-de-aire-no-responde/",
+    "reason": "Clean troubleshooting guide migrated with 1-hop 301"
+  },
+  {
+    "source": "/accesorios/accesorios-imprescindibles-para-tu-freidora-de-aire/",
+    "destination": "/accesorios/accesorios-imprescindibles-freidora-de-aire/",
+    "reason": "Clean accessory buying guide migrated via 301"
+  },
+  {
+    "source": "/trucos/como-precalentar-correctamente-una-freidora-de-aire/",
+    "destination": "/guias-y-tiempos/como-precalentar-freidora-de-aire/",
+    "reason": "Clean technique guide migrated via 301"
+  },
+  {
+    "source": "/mantenimiento/errores-comunes-al-limpiar-una-freidora-de-aire-y-como-evitarlos/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Overlapping cleaning article merged via 301"
+  },
+  {
+    "source": "/trucos/consejos-para-cocinar-alimentos-congelados-en-freidora-de-aire/",
+    "destination": "/guias-y-tiempos/cocinar-congelados-freidora-de-aire/",
+    "reason": "Clean technique guide migrated via 301"
+  },
+  {
+    "source": "/mantenimiento/cada-cuanto-tiempo-limpiar-una-freidora-de-aire-correctamente/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Overlapping cleaning article merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/mi-freidora-se-apaga-sola-por-que-sucede-y-como-arreglarlo/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-se-apaga-sola/",
+    "reason": "Clean troubleshooting guide migrated with 1-hop 301"
+  },
+  {
+    "source": "/accesorios/mejores-pinzas-para-manipular-alimentos-en-freidora-sin-quemarte/",
+    "destination": "/accesorios/pinzas-silicona-freidora-de-aire/",
+    "reason": "Clean accessory buying guide migrated via 301"
+  },
+  {
+    "source": "/mantenimiento/como-limpiar-freidoras-con-revestimiento-antiadherente/",
+    "destination": "/limpieza-y-mantenimiento/limpiar-cesta-antiadherente-freidora-de-aire/",
+    "reason": "Clean maintenance pillar migrated via 301"
+  },
+  {
+    "source": "/mantenimiento/que-partes-desmontar-antes-de-lavar-una-freidora-de-aire/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Overlapping cleaning article merged via 301"
+  },
+  {
+    "source": "/accesorios/rejillas-metalicas-para-aprovechar-mejor-el-espacio-de-coccion/",
+    "destination": "/accesorios/rejillas-doble-altura-freidora-de-aire/",
+    "reason": "Clean accessory buying guide migrated via 301"
+  },
+  {
+    "source": "/accesorios/envases-de-silicona-compatibles-con-freidoras-de-aire/",
+    "destination": "/accesorios/moldes-silicona-freidora-de-aire/",
+    "reason": "Clean accessory buying guide migrated via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/que-hacer-si-la-freidora-lanza-humo-al-cocinar/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-echa-humo/",
+    "reason": "Clean troubleshooting guide migrated with 1-hop 301"
+  },
+  {
+    "source": "/accesorios/tapetes-reutilizables-para-evitar-que-la-comida-se-pegue/",
+    "destination": "/accesorios/alfombrillas-silicona-reutilizables-freidora-de-aire/",
+    "reason": "Clean accessory buying guide migrated via 301"
+  },
+  {
+    "source": "/accesorios/accesorios-para-cocinar-al-vapor-dentro-de-la-freidora/",
+    "destination": "/accesorios/accesorios-imprescindibles-freidora-de-aire/",
+    "reason": "Overlapping accessory guide merged via 301"
+  },
+  {
+    "source": "/accesorios/como-usar-separadores-para-cocinar-varios-alimentos-a-la-vez/",
+    "destination": "/accesorios/separadores-cesta-freidora-de-aire/",
+    "reason": "Clean accessory buying guide migrated via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-modelos-con-doble-canasta-posibles-causas-y-soluciones/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/recetas/plato-principal-bajo-en-calorias-en-freidora-de-pollo-con-pocas-calorias/",
+    "destination": "/recetas/pollo-en-freidora-de-aire/",
+    "reason": "Pollo matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidoras-con-pantalla-tactil-posibles-causas-y-soluciones/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/trucos/cuanto-tiempo-necesitan-al-cocinar-papas-en-freidora-de-aire-multifuncion/",
+    "destination": "/guias-y-tiempos/tiempo-temperatura-papas-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/mantenimiento/que-productos-utilizar-en-la-canasta-sin-danar-el-teflon/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Maintenance matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/trucos/cuanto-tiempo-necesitan-al-cocinar-papas-con-freidora-de-aire-silenciosa/",
+    "destination": "/guias-y-tiempos/tiempo-temperatura-papas-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/trucos/cuanto-tiempo-necesitan-al-cocinar-papas-sin-ensuciar-la-cesta/",
+    "destination": "/guias-y-tiempos/tiempo-temperatura-papas-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidora-de-aire-digital-como-solucionarlo-facilmente/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/trucos/a-que-temperatura-cocinarlos-al-cocinar-papas-en-freidora-de-aire-digital/",
+    "destination": "/guias-y-tiempos/tiempo-temperatura-papas-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/recetas/preparacion-sencilla-con-freidora-sin-aceite-de-pollo-crujiente/",
+    "destination": "/recetas/pollo-en-freidora-de-aire/",
+    "reason": "Pollo matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidora-sin-aceite-como-solucionarlo-facilmente/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/recetas/preparacion-sencilla-con-freidora-sin-aceite-de-pollo-sin-aceite/",
+    "destination": "/recetas/pollo-en-freidora-de-aire/",
+    "reason": "Pollo matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/trucos/a-que-temperatura-cocinarlos-al-cocinar-papas-usando-una-freidora-de-aire-pequena/",
+    "destination": "/guias-y-tiempos/tiempo-temperatura-papas-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-modelos-con-doble-canasta-como-solucionarlo-facilmente/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/mantenimiento/pasos-para-desinfectarla-en-la-canasta-con-freidora-de-gran-capacidad/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Maintenance matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidoras-pequenas-como-solucionarlo-facilmente/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/trucos/a-que-temperatura-cocinarlos-al-cocinar-papas-con-freidora-de-aire-silenciosa/",
+    "destination": "/guias-y-tiempos/tiempo-temperatura-papas-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/mantenimiento/pasos-para-desinfectarla-en-la-canasta-en-freidoras-con-revestimiento-ceramico/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Maintenance matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/trucos/a-que-temperatura-cocinarlos-al-cocinar-papas-en-freidoras-de-gran-capacidad/",
+    "destination": "/guias-y-tiempos/tiempo-temperatura-papas-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidora-de-gran-capacidad-como-solucionarlo-facilmente/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/mantenimiento/pasos-para-desinfectarla-en-la-canasta-usando-productos-naturales/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Maintenance matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/trucos/a-que-temperatura-cocinarlos-al-cocinar-papas-sin-ensuciar-la-cesta/",
+    "destination": "/guias-y-tiempos/tiempo-temperatura-papas-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-modelos-silenciosos-como-solucionarlo-facilmente/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/trucos/como-evitar-que-se-quemen-al-cocinar-papas-usando-freidora-con-doble-canasta/",
+    "destination": "/guias-y-tiempos/tiempo-temperatura-papas-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidoras-con-temporizador-que-revisar-antes-de-repararla/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/recetas/receta-saludable-con-freidora-de-aire-de-zanahoria-al-vapor/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/recetas/receta-saludable-con-freidora-de-aire-de-zanahoria-sin-aceite/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/recetas/receta-saludable-con-freidora-de-aire-de-zanahoria-con-pocas-calorias/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidora-de-aire-digital-como-evitar-que-vuelva-a-suceder/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/mantenimiento/trucos-para-evitar-acumulacion-de-grasa-en-la-canasta-en-freidora-de-aire-digital/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Maintenance matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/recetas/como-preparar-en-freidora-de-aire-de-zanahoria-crujiente/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/mantenimiento/trucos-para-evitar-acumulacion-de-grasa-en-la-canasta-usando-freidora-de-aire-con-doble-canasta/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Maintenance matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/recetas/como-preparar-en-freidora-de-aire-de-zanahoria-al-vapor/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidora-sin-aceite-como-evitar-que-vuelva-a-suceder/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/trucos/errores-al-cocinarlos-al-cocinar-papas-en-freidora-sin-aceite/",
+    "destination": "/guias-y-tiempos/tiempo-temperatura-papas-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/mantenimiento/trucos-para-evitar-acumulacion-de-grasa-en-la-canasta-en-freidora-sin-aceite/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Maintenance matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/mantenimiento/trucos-para-evitar-acumulacion-de-grasa-en-la-canasta-con-freidora-de-gran-capacidad/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Maintenance matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/accesorios/cestas-extraibles-para-evitar-que-la-comida-se-pegue-cuales-son-sus-beneficios/",
+    "destination": "/accesorios/cestas-recambio-extraibles-freidora-de-aire/",
+    "reason": "Cestas-extraibles clone with impressions merged via 301"
+  },
+  {
+    "source": "/recetas/como-preparar-en-freidora-de-aire-de-zanahoria-vegana/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidoras-pequenas-como-evitar-que-vuelva-a-suceder/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/mantenimiento/trucos-para-evitar-acumulacion-de-grasa-en-la-canasta-en-freidoras-con-revestimiento-ceramico/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Maintenance matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/trucos/errores-al-cocinarlos-al-cocinar-papas-en-freidoras-de-gran-capacidad/",
+    "destination": "/guias-y-tiempos/tiempo-temperatura-papas-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/accesorios/cestas-extraibles-para-evitar-que-la-comida-se-pegue-que-considerar-antes-de-comprarlos/",
+    "destination": "/accesorios/cestas-recambio-extraibles-freidora-de-aire/",
+    "reason": "Cestas-extraibles clone with impressions merged via 301"
+  },
+  {
+    "source": "/trucos/errores-al-cocinarlos-al-cocinar-papas-usando-papel-especial-para-freidoras/",
+    "destination": "/guias-y-tiempos/tiempo-temperatura-papas-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/mantenimiento/trucos-para-evitar-acumulacion-de-grasa-en-la-canasta-usando-productos-naturales/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Maintenance matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/trucos/errores-al-cocinarlos-al-cocinar-papas-sin-ensuciar-la-cesta/",
+    "destination": "/guias-y-tiempos/tiempo-temperatura-papas-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/mantenimiento/trucos-para-evitar-acumulacion-de-grasa-en-la-canasta-sin-danar-el-teflon/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Maintenance matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-modelos-silenciosos-como-evitar-que-vuelva-a-suceder/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/accesorios/cestas-extraibles-para-evitar-que-la-comida-se-pegue-para-que-sirven-exactamente/",
+    "destination": "/accesorios/cestas-recambio-extraibles-freidora-de-aire/",
+    "reason": "Cestas-extraibles clone with impressions merged via 301"
+  },
+  {
+    "source": "/mantenimiento/trucos-para-evitar-acumulacion-de-grasa-en-la-canasta-sin-desmontar-el-aparato/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Maintenance matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidoras-con-pantalla-tactil-como-evitar-que-vuelva-a-suceder/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/trucos/como-hacerlos-mas-saludables-al-cocinar-papas-en-freidora-sin-aceite/",
+    "destination": "/guias-y-tiempos/tiempo-temperatura-papas-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/mantenimiento/trucos-para-evitar-acumulacion-de-grasa-en-la-canasta-de-forma-rapida-y-segura/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Maintenance matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidoras-con-temporizador-como-evitar-que-vuelva-a-suceder/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/recetas/plato-principal-bajo-en-calorias-en-freidora-de-zanahoria-ligera/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidoras-portatiles-como-evitar-que-vuelva-a-suceder/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidoras-con-rejilla-desmontable-como-evitar-que-vuelva-a-suceder/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidora-de-aire-digital-errores-comunes-que-lo-provocan/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/recetas/comida-rapida-y-saludable-con-freidora-de-aire-de-zanahoria-crujiente/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/accesorios/cestas-extraibles-para-evitar-que-la-comida-se-pegue-como-lavarlos-sin-danarlos/",
+    "destination": "/accesorios/cestas-recambio-extraibles-freidora-de-aire/",
+    "reason": "Cestas-extraibles clone with impressions merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidora-sin-aceite-errores-comunes-que-lo-provocan/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/recetas/comida-rapida-y-saludable-con-freidora-de-aire-de-zanahoria-ligera/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/trucos/cuando-voltearlos-para-mejor-resultado-al-cocinar-papas-usando-una-freidora-de-aire-pequena/",
+    "destination": "/guias-y-tiempos/tiempo-temperatura-papas-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/recetas/comida-rapida-y-saludable-con-freidora-de-aire-de-zanahoria-con-especias/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-modelos-con-doble-canasta-errores-comunes-que-lo-provocan/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/recetas/comida-rapida-y-saludable-con-freidora-de-aire-de-zanahoria-con-pocas-calorias/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/recetas/comida-rapida-y-saludable-con-freidora-de-aire-de-zanahoria-alta-en-proteina/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/trucos/cuando-voltearlos-para-mejor-resultado-al-cocinar-papas-en-modelos-con-pantalla-tactil/",
+    "destination": "/guias-y-tiempos/tiempo-temperatura-papas-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/mantenimiento/como-secarla-bien-despues-de-lavarla-en-la-canasta-de-forma-rapida-y-segura/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Maintenance matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/recetas/comida-rapida-y-saludable-con-freidora-de-aire-de-zanahoria-vegana/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/trucos/cuando-voltearlos-para-mejor-resultado-al-cocinar-papas-con-freidora-de-aire-silenciosa/",
+    "destination": "/guias-y-tiempos/tiempo-temperatura-papas-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/accesorios/cestas-extraibles-para-mejorar-la-circulacion-del-aire-como-se-usan-correctamente/",
+    "destination": "/accesorios/cestas-recambio-extraibles-freidora-de-aire/",
+    "reason": "Cestas-extraibles clone with impressions merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidora-de-gran-capacidad-errores-comunes-que-lo-provocan/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/recetas/preparacion-sencilla-con-freidora-sin-aceite-de-zanahoria-al-vapor/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/trucos/cuando-voltearlos-para-mejor-resultado-al-cocinar-papas-sin-ensuciar-la-cesta/",
+    "destination": "/guias-y-tiempos/tiempo-temperatura-papas-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/recetas/preparacion-sencilla-con-freidora-sin-aceite-de-zanahoria-sin-aceite/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/accesorios/cestas-extraibles-para-mejorar-la-circulacion-del-aire-cuales-son-sus-beneficios/",
+    "destination": "/accesorios/cestas-recambio-extraibles-freidora-de-aire/",
+    "reason": "Cestas-extraibles clone with impressions merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidoras-con-temporizador-errores-comunes-que-lo-provocan/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/recetas/almuerzo-bajo-en-grasa-con-freidora-de-aire-de-zanahoria-ligera/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/trucos/como-cocinarlos-bien-al-cocinar-pollo-con-freidora-de-aire-silenciosa/",
+    "destination": "/recetas/pollo-en-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/mantenimiento/formas-de-mantenerla-sin-olores-en-la-canasta-sin-danar-el-teflon/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Maintenance matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/recetas/almuerzo-bajo-en-grasa-con-freidora-de-aire-de-zanahoria-sin-aceite/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/recetas/almuerzo-bajo-en-grasa-con-freidora-de-aire-de-zanahoria-con-especias/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/accesorios/cestas-extraibles-para-mejorar-la-circulacion-del-aire-para-que-sirven-exactamente/",
+    "destination": "/accesorios/cestas-recambio-extraibles-freidora-de-aire/",
+    "reason": "Cestas-extraibles clone with impressions merged via 301"
+  },
+  {
+    "source": "/recetas/almuerzo-bajo-en-grasa-con-freidora-de-aire-de-zanahoria-con-pocas-calorias/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidoras-con-rejilla-desmontable-errores-comunes-que-lo-provocan/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/mantenimiento/formas-de-mantenerla-sin-olores-en-la-canasta-de-forma-rapida-y-segura/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Maintenance matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidora-de-aire-digital-guia-paso-a-paso-para-arreglarla/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidora-sin-aceite-guia-paso-a-paso-para-arreglarla/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/accesorios/cestas-extraibles-para-mejorar-la-circulacion-del-aire-como-elegir-el-mejor-para-tu-modelo/",
+    "destination": "/accesorios/cestas-recambio-extraibles-freidora-de-aire/",
+    "reason": "Cestas-extraibles clone with impressions merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-modelos-con-doble-canasta-guia-paso-a-paso-para-arreglarla/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidoras-pequenas-guia-paso-a-paso-para-arreglarla/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/recetas/opcion-saludable-en-freidora-de-zanahoria-crujiente/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/mantenimiento/como-limpiarla-despues-de-cocinar-alimentos-grasos-en-la-canasta-usando-productos-naturales/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Maintenance matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-modelos-silenciosos-guia-paso-a-paso-para-arreglarla/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/mantenimiento/como-limpiarla-despues-de-cocinar-alimentos-grasos-en-la-canasta-sin-desmontar-el-aparato/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Maintenance matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/recetas/opcion-saludable-en-freidora-de-zanahoria-con-pocas-calorias/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidoras-con-pantalla-tactil-guia-paso-a-paso-para-arreglarla/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/mantenimiento/como-limpiarla-despues-de-cocinar-alimentos-grasos-en-la-canasta-de-forma-rapida-y-segura/",
+    "destination": "/limpieza-y-mantenimiento/como-limpiar-freidora-de-aire/",
+    "reason": "Maintenance matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/recetas/opcion-saludable-en-freidora-de-zanahoria-vegana/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/recetas/receta-sin-fritura-con-freidora-de-aire-de-zanahoria-ligera/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidoras-portatiles-guia-paso-a-paso-para-arreglarla/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/recetas/receta-sin-fritura-con-freidora-de-aire-de-zanahoria-sin-aceite/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/recetas/receta-sin-fritura-con-freidora-de-aire-de-zanahoria-vegana/",
+    "destination": "/recetas/zanahorias-en-freidora-de-aire/",
+    "reason": "Zanahoria matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/problemas-y-soluciones/freidora-de-aire-no-calienta-en-freidora-sin-aceite-cuando-acudir-al-servicio-tecnico/",
+    "destination": "/limpieza-y-mantenimiento/freidora-de-aire-no-calienta/",
+    "reason": "Cannibalized no-calienta variant with GSC impressions merged via 301"
+  },
+  {
+    "source": "/recetas/receta-saludable-con-freidora-de-aire-de-berenjena-sin-aceite/",
+    "destination": "/recetas/berenjenas-en-freidora-de-aire/",
+    "reason": "Berenjena matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/recetas/receta-saludable-con-freidora-de-aire-de-berenjena-con-pocas-calorias/",
+    "destination": "/recetas/berenjenas-en-freidora-de-aire/",
+    "reason": "Berenjena matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/recetas/como-preparar-en-freidora-de-aire-de-berenjena-crujiente/",
+    "destination": "/recetas/berenjenas-en-freidora-de-aire/",
+    "reason": "Berenjena matrix clone with GSC impressions merged into master recipe"
+  },
+  {
+    "source": "/trucos/como-evitar-que-se-quemen-al-cocinar-pollo-en-freidora-de-aire-digital/",
+    "destination": "/recetas/pollo-en-freidora-de-aire/",
+    "reason": "Trucos matrix clone with impressions merged via 301"
+  },
+  {
+    "source": "/category/recetas/",
+    "destination": "/recetas/",
+    "reason": "Legacy archive hub /recetas/ -> /recetas/"
+  },
+  {
+    "source": "/category/accesorios/",
+    "destination": "/accesorios/",
+    "reason": "Legacy archive hub /accesorios/ -> /accesorios/"
+  },
+  {
+    "source": "/category/resenas/",
+    "destination": "/comparativas/",
+    "reason": "Legacy archive hub /resenas/ -> /comparativas/"
+  },
+  {
+    "source": "/resenas/",
+    "destination": "/comparativas/",
+    "reason": "Legacy archive hub /resenas/ -> /comparativas/"
+  },
+  {
+    "source": "/category/curiosidades/",
+    "destination": "/guias-y-tiempos/",
+    "reason": "Legacy archive hub /curiosidades/ -> /guias-y-tiempos/"
+  },
+  {
+    "source": "/curiosidades/",
+    "destination": "/guias-y-tiempos/",
+    "reason": "Legacy archive hub /curiosidades/ -> /guias-y-tiempos/"
+  },
+  {
+    "source": "/category/trucos/",
+    "destination": "/guias-y-tiempos/",
+    "reason": "Legacy archive hub /trucos/ -> /guias-y-tiempos/"
+  },
+  {
+    "source": "/trucos/",
+    "destination": "/guias-y-tiempos/",
+    "reason": "Legacy archive hub /trucos/ -> /guias-y-tiempos/"
+  },
+  {
+    "source": "/category/mantenimiento/",
+    "destination": "/limpieza-y-mantenimiento/",
+    "reason": "Legacy archive hub /mantenimiento/ -> /limpieza-y-mantenimiento/"
+  },
+  {
+    "source": "/mantenimiento/",
+    "destination": "/limpieza-y-mantenimiento/",
+    "reason": "Legacy archive hub /mantenimiento/ -> /limpieza-y-mantenimiento/"
+  },
+  {
+    "source": "/category/problemas-y-soluciones/",
+    "destination": "/limpieza-y-mantenimiento/",
+    "reason": "Legacy archive hub /problemas-y-soluciones/ -> /limpieza-y-mantenimiento/"
+  },
+  {
+    "source": "/problemas-y-soluciones/",
+    "destination": "/limpieza-y-mantenimiento/",
+    "reason": "Legacy archive hub /problemas-y-soluciones/ -> /limpieza-y-mantenimiento/"
+  }
+]

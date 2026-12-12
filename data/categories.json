@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "freidoras-de-aire",
+    "name": "Freidoras de Aire",
+    "shortName": "Freidoras",
+    "badge": "Guías de Compra",
+    "description": "Comparativas técnicas de freidoras de aire por capacidad real (1.5 L a 10 L XXL), modelos sin teflón ni PFAS de cristal o acero inoxidable, opciones compactas, silenciosas y de bajo consumo."
+  },
+  {
+    "slug": "hornos-y-doble-cesta",
+    "name": "Hornos y Doble Cesta",
+    "shortName": "Doble Cesta y Hornos",
+    "badge": "Gran Capacidad",
+    "description": "Freidoras de aire Dual Zone con doble compartimento independiente y Sync Finish, divisores MegaZone y hornos freidora de aire de 12 L a 25 L con doble resistencia y rostizador."
+  },
+  {
+    "slug": "comparativas",
+    "name": "Comparativas y Marcas",
+    "shortName": "Comparativas",
+    "badge": "Análisis Directos",
+    "description": "Duelos cara a cara entre Cosori, Ninja, Cecotec, Philips, Xiaomi, Moulinex, Tefal, Instant Vortex, Oster, Gourmia y análisis a fondo de los modelos más vendidos en España y América."
+  },
+  {
+    "slug": "accesorios",
+    "name": "Accesorios y Sprays",
+    "shortName": "Accesorios",
+    "badge": "Equipamiento",
+    "description": "Pulverizadores de aceite de vidrio sin propelentes, moldes de silicona platino por medidas exactas, papel pergamino perforado, rejillas doble altura, pinzas y termómetros digitales."
+  },
+  {
+    "slug": "coccion-saludable",
+    "name": "Cocción Saludable Sin Tóxicos",
+    "shortName": "Cocción Sin Tóxicos",
+    "badge": "Sin PFAS / PFOA",
+    "description": "Parrillas eléctricas sin humo, sartenes cerámicas y de acero inoxidable libres de PTFE/PFOA, deshidratadores de alimentos, vaporeras y utensilios culinarios seguros."
+  },
+  {
+    "slug": "guias-y-tiempos",
+    "name": "Guías, Tiempos y Salud",
+    "shortName": "Tiempos y Guías",
+    "badge": "Tablas °C / °F",
+    "description": "Tablas exactas de tiempos y temperaturas por corte de carne, pescado, verduras y congelados, conversión de horno a freidora de aire, materiales aptos, aceites y consumo eléctrico kWh."
+  },
+  {
+    "slug": "limpieza-y-mantenimiento",
+    "name": "Limpieza, Averías y Seguridad",
+    "shortName": "Limpieza y Averías",
+    "badge": "Mantenimiento",
+    "description": "Cómo desengrasar la resistencia superior, proteger el revestimiento antiadherente, eliminar olores y solucionar averías frecuentes cuando la freidora no calienta o no gira el ventilador."
+  },
+  {
+    "slug": "recetas",
+    "name": "Recetas en Freidora de Aire",
+    "shortName": "Recetas",
+    "badge": "Paso a Paso",
+    "description": "Recetas pilares únicas con ficha rápida de temperatura en °C y °F, tiempos exactos de volteo y variantes dietéticas integradas para lograr exteriores crujientes con mínima grasa."
+  }
+]

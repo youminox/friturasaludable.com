@@ -1,0 +1,33 @@
+{
+  "name": "friturasaludable-com",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "prebuild": "node scripts/build-index.mjs",
+    "migrate:wp": "node scripts/migrate-wp.mjs",
+    "verify:wp": "node scripts/verify-wp-migration.mjs",
+    "validate:articles": "node scripts/validate-articles.mjs",
+    "vault": "node scripts/manage_vault.mjs"
+  },
+  "dependencies": {
+    "next": "16.1.6",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "sharp": "^0.34.0",
+    "tailwindcss": "^4",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "max": 20,
+  "apiCalls": 20,
+  "images": [
+    {
+      "slug": "freidoras-de-aire-cristal-sin-teflon",
+      "category": "freidoras-de-aire",
+      "file": "/img/articulos/freidoras-de-aire-cristal-sin-teflon.webp",
+      "bytes": 72064,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "749db46a7c7387b7",
+      "prompt": "Modern transparent borosilicate glass basket air fryer filled with golden crispy sweet potato wedges resting on a bright white marble kitchen countertop, placed on a bright Mediterranean white quartz kitchen counter in crisp morning sunlight with ceramic prep bowls, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:51:48.933Z"
+    },
+    {
+      "slug": "freidoras-de-aire-acero-inoxidable",
+      "category": "freidoras-de-aire",
+      "file": "/img/articulos/freidoras-de-aire-acero-inoxidable.webp",
+      "bytes": 71950,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "018246b8d04dc85c",
+      "prompt": "Sleek brushed stainless steel air fryer with a metal perforated cooking basket showing roasted golden chicken wings on a warm oak countertop, placed on a warm natural oak butcher-block countertop beside handmade cream subway tiles and fresh herbs, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:51:58.755Z"
+    },
+    {
+      "slug": "freidoras-de-aire-familiares-xxl-8-10-litros",
+      "category": "freidoras-de-aire",
+      "file": "/img/articulos/freidoras-de-aire-familiares-xxl-8-10-litros.webp",
+      "bytes": 51794,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "bb0626dbdeb2abee",
+      "prompt": "Large matte black family-sized XXL air fryer with open square basket loaded with crispy golden fries and herbs on a sunlit stone counter, placed on a sunlit minimalist limestone kitchen island with soft side shadows and linen dish towel, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:52:06.637Z"
+    },
+    {
+      "slug": "freidoras-de-aire-compactas-2-3-5-litros",
+      "category": "freidoras-de-aire",
+      "file": "/img/articulos/freidoras-de-aire-compactas-2-3-5-litros.webp",
+      "bytes": 46730,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "26b272ca2ac8f7ec",
+      "prompt": "Compact cream-beige countertop air fryer sized for a small apartment kitchen next to fresh rosemary and ceramic bowls in natural light, placed on a clean Scandinavian birch wood kitchen counter with soft diffused daylight through a tall window, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:52:15.823Z"
+    },
+    {
+      "slug": "freidoras-de-aire-cesta-ceramica-sin-ptfe",
+      "category": "freidoras-de-aire",
+      "file": "/img/articulos/freidoras-de-aire-cesta-ceramica-sin-ptfe.webp",
+      "bytes": 64144,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "c7831426e744047b",
+      "prompt": "Modern matte graphite air fryer with a glossy ceramic-coated non-stick drawer filled with roasted Mediterranean vegetables on a quartz counter, placed on a contemporary warm-grey terrazzo kitchen counter with fresh rosemary sprigs and olive branch, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:52:24.594Z"
+    },
+    {
+      "slug": "freidoras-de-aire-silenciosas-motor-dc",
+      "category": "freidoras-de-aire",
+      "file": "/img/articulos/freidoras-de-aire-silenciosas-motor-dc.webp",
+      "bytes": 51700,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "feba5f8355f4fb73",
+      "prompt": "Minimalist matte charcoal air fryer with clean curved body sitting neatly on a calm Scandinavian light wood kitchen counter, placed on a bright Spanish apartment kitchen counter in honed travertine stone with natural morning light, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:52:32.881Z"
+    },
+    {
+      "slug": "freidoras-de-aire-doble-cesta-dual-zone",
+      "category": "hornos-y-doble-cesta",
+      "file": "/img/articulos/freidoras-de-aire-doble-cesta-dual-zone.webp",
+      "bytes": 63934,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "5ad0f47ee68731da",
+      "prompt": "Wide dual-basket air fryer with two side-by-side pulled drawers, one holding crispy salmon fillets and the other roasted broccoli and potatoes on a bright counter, placed on a warm walnut wood countertop beside matte sage ceramic jars and fresh lemons, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:52:42.534Z"
+    },
+    {
+      "slug": "hornos-freidora-de-aire-12-25-litros",
+      "category": "hornos-y-doble-cesta",
+      "file": "/img/articulos/hornos-freidora-de-aire-12-25-litros.webp",
+      "bytes": 68474,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "9e52b5381a5450a0",
+      "prompt": "Brushed stainless steel countertop air fryer toaster oven with French glass doors revealing three racks of roasted chicken and crisp vegetables, placed on a sleek off-white matte countertop with warm golden-hour natural side lighting, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:52:49.580Z"
+    },
+    {
+      "slug": "freidoras-de-aire-doble-cesta-vertical",
+      "category": "hornos-y-doble-cesta",
+      "file": "/img/articulos/freidoras-de-aire-doble-cesta-vertical.webp",
+      "bytes": 71076,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "3a830f5002598032",
+      "prompt": "Slim vertical stacked double-drawer air fryer saving counter space next to tiled backsplash with crispy wings and wedges visible, placed on a sunlit rustic-modern kitchen counter in pale granite with clean wooden cutting board, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:52:57.149Z"
+    },
+    {
+      "slug": "freidoras-de-aire-doble-resistencia",
+      "category": "hornos-y-doble-cesta",
+      "file": "/img/articulos/freidoras-de-aire-doble-resistencia.webp",
+      "bytes": 42532,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "be08e57a7a1eb8e9",
+      "prompt": "Modern dark slate air fryer with pulled square drawer showing evenly browned crispy potatoes and glazed chicken thighs on a clean kitchen island, placed on a crisp white Carrara marble kitchen island with subtle natural veining and warm daylight, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:53:04.946Z"
+    },
+    {
+      "slug": "cosori-vs-ninja-freidora-de-aire",
+      "category": "comparativas",
+      "file": "/img/articulos/cosori-vs-ninja-freidora-de-aire.webp",
+      "bytes": 76748,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "5a4e9b384163bd2a",
+      "prompt": "Two contemporary countertop air fryers side by side on a sunlit terrazzo kitchen counter, one single wide basket and one dual drawer, no logos or text, placed on a tidy light-beige stone countertop in a bright European home kitchen, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:53:22.070Z"
+    },
+    {
+      "slug": "cecotec-vs-cosori-freidora-de-aire",
+      "category": "comparativas",
+      "file": "/img/articulos/cecotec-vs-cosori-freidora-de-aire.webp",
+      "bytes": 64858,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "fbf774dbd4214396",
+      "prompt": "Comparison setup of two modern black and stainless air fryers on a warm Spanish kitchen counter with freshly cooked golden croquettes and peppers, placed on a clean natural ash wood counter with soft overcast window lighting and ceramic salt cellar, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:53:29.695Z"
+    },
+    {
+      "slug": "philips-vs-cosori-freidora-de-aire",
+      "category": "comparativas",
+      "file": "/img/articulos/philips-vs-cosori-freidora-de-aire.webp",
+      "bytes": 67850,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "ec00de7ff18a2861",
+      "prompt": "Two premium matte-finish air fryers placed beside ceramic serving plates with crispy baked potatoes and fresh thyme on a bright marble counter, placed on a modern sandstone kitchen counter beside potted fresh basil and thyme, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:53:37.241Z"
+    },
+    {
+      "slug": "xiaomi-vs-cecotec-freidora-de-aire",
+      "category": "comparativas",
+      "file": "/img/articulos/xiaomi-vs-cecotec-freidora-de-aire.webp",
+      "bytes": 37010,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "5181f2b459bf08c0",
+      "prompt": "Sleek white minimalist cylindrical air fryer beside a matte black square air fryer on a sunlit modern wooden kitchen countertop, placed on a calm minimalist taupe stone countertop with soft natural cross-lighting, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:53:43.791Z"
+    },
+    {
+      "slug": "pulverizadores-aceite-vidrio-freidora-de-aire",
+      "category": "accesorios",
+      "file": "/img/articulos/pulverizadores-aceite-vidrio-freidora-de-aire.webp",
+      "bytes": 60578,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "11ad530fdeae28a5",
+      "prompt": "Clear borosilicate glass olive oil mister spray bottle filled with golden extra virgin olive oil beside fresh olives and an air fryer basket on a stone counter, placed on a bright open-plan kitchen island with warm maple wood accents and sunlit backdrop, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:53:51.966Z"
+    },
+    {
+      "slug": "kits-accesorios-freidora-de-aire",
+      "category": "accesorios",
+      "file": "/img/articulos/kits-accesorios-freidora-de-aire.webp",
+      "bytes": 87954,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "7273e2289b1977cb",
+      "prompt": "Neatly arranged flat-lay of air fryer kitchen accessories on warm light oak: platinum silicone basket liner, stainless steel double rack, skewers, silicone tongs and perforated parchment rounds, placed on a sunlit matte cream ceramic counter with fresh whole garlic bulbs and olive oil cruet, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:54:02.150Z"
+    },
+    {
+      "slug": "termometros-digitales-lectura-instantanea",
+      "category": "accesorios",
+      "file": "/img/articulos/termometros-digitales-lectura-instantanea.webp",
+      "bytes": 73444,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "659360301e1a0ae7",
+      "prompt": "Sleek folding stainless-steel probe kitchen thermometer resting on a walnut cutting board next to a juicy seared chicken breast and air fryer basket, placed on a clean warm concrete kitchen countertop in soft morning light with fresh parsley, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:54:10.715Z"
+    },
+    {
+      "slug": "bases-termoaislantes-debajo-freidora-de-aire",
+      "category": "accesorios",
+      "file": "/img/articulos/bases-termoaislantes-debajo-freidora-de-aire.webp",
+      "bytes": 53526,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "5acc19a0d75aafe5",
+      "prompt": "Thick heat-resistant matte grey silicone countertop protector mat positioned neatly beneath a modern air fryer on a white quartz kitchen surface, placed on a bright whitewashed oak kitchen counter with warm amber afternoon sunbeams, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:54:18.749Z"
+    },
+    {
+      "slug": "sartenes-ceramica-acero-sin-pfas",
+      "category": "coccion-saludable",
+      "file": "/img/articulos/sartenes-ceramica-acero-sin-pfas.webp",
+      "bytes": 57440,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "a7d3818b858c5a11",
+      "prompt": "Two pristine light-cream ceramic coated skillets and a tri-ply stainless steel frying pan arranged on a bright wooden kitchen island with fresh vegetables, placed on a modern light-slate kitchen surface with natural wood shelving softly blurred behind, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:54:27.147Z"
+    },
+    {
+      "slug": "parrillas-electricas-sin-humo-interior",
+      "category": "coccion-saludable",
+      "file": "/img/articulos/parrillas-electricas-sin-humo-interior.webp",
+      "bytes": 87088,
+      "quality": 76,
+      "model": "gpt-image-2.5-flare",
+      "signature": "9c16be64e2e522a1",
+      "prompt": "Sleek stainless steel indoor smokeless electric countertop grill open to show seared salmon fillets and char-marked asparagus in natural morning light, placed on a sunlit travertine counter in a Mediterranean kitchen with crisp natural focus, natural realistic 50mm lens kitchen editorial photography",
+      "createdAt": "2026-12-12T23:54:36.539Z"
+    }
+  ]
+}
