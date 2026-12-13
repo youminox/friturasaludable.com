@@ -22,9 +22,11 @@ export interface AffiliateProductItem {
 export default function AmazonAffiliateBox({
   products,
   heading = "Modelos y Equipamiento Recomendado en Amazon",
+  variant = "full",
 }: {
   products: AffiliateProductItem[];
   heading?: string;
+  variant?: "full" | "compact";
 }) {
   const [region, setRegion] = useState<AmazonStoreRegion>("ES");
 
@@ -33,6 +35,74 @@ export default function AmazonAffiliateBox({
   }, []);
 
   if (!products || products.length === 0) return null;
+
+  if (variant === "compact") {
+    return (
+      <section
+        aria-label="Equipamiento recomendado en Amazon"
+        className="my-6 rounded-2xl border border-[#e7dfd3] bg-gradient-to-r from-[#faf6f0] to-white p-4 shadow-sm"
+      >
+        <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <p className="text-xs font-extrabold uppercase tracking-wider text-[#2f6b4f]">
+            {heading}
+          </p>
+          <div className="inline-flex items-center gap-1 rounded-full bg-[#f3ece1] p-0.5 text-[11px] font-semibold">
+            <button
+              type="button"
+              onClick={() => setRegion("ES")}
+              className={`px-2.5 py-0.5 rounded-full transition-colors cursor-pointer ${
+                region === "ES" ? "bg-[#c84b21] text-white" : "text-stone-700 hover:text-stone-900"
+              }`}
+            >
+              🇪🇸 Amazon.es
+            </button>
+            <button
+              type="button"
+              onClick={() => setRegion("US")}
+              className={`px-2.5 py-0.5 rounded-full transition-colors cursor-pointer ${
+                region === "US" ? "bg-[#c84b21] text-white" : "text-stone-700 hover:text-stone-900"
+              }`}
+            >
+              🌎 Amazon.com
+            </button>
+          </div>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          {products.slice(0, 2).map((p, idx) => {
+            const url = buildAmazonSearchUrl(p.queryES, p.queryUS, region);
+            return (
+              <div
+                key={`${p.name}-${idx}`}
+                className="flex items-center justify-between gap-3 rounded-xl border border-[#e7dfd3] bg-white px-3.5 py-2.5"
+              >
+                <div className="min-w-0">
+                  {p.badge && (
+                    <span className="inline-block text-[10px] font-bold uppercase tracking-wide text-[#2f6b4f]">
+                      {p.badge}
+                    </span>
+                  )}
+                  <p className="text-xs sm:text-sm font-extrabold text-stone-900 truncate">
+                    {p.name}
+                  </p>
+                  {p.idealFor && (
+                    <p className="text-[11px] text-stone-600 truncate">{p.idealFor}</p>
+                  )}
+                </div>
+                <a
+                  href={url}
+                  target="_blank"
+                  rel="nofollow sponsored noopener noreferrer"
+                  className="shrink-0 rounded-lg bg-[#c84b21] hover:bg-[#9a3412] px-3 py-2 text-xs font-bold text-white transition-colors"
+                >
+                  Ver en Amazon ↗
+                </a>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+    );
+  }
 
   return (
     <section

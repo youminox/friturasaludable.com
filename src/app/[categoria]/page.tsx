@@ -36,6 +36,20 @@ export async function generateMetadata({
       url: `${SITE_URL}/${cat.slug}/`,
       title: `${cat.name} | ${SITE_NAME}`,
       description: cat.description,
+      images: [
+        {
+          url: `${SITE_URL}/img/og-default.webp`,
+          width: 1200,
+          height: 675,
+          alt: `${cat.name} — ${SITE_NAME}`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${cat.name} | ${SITE_NAME}`,
+      description: cat.description,
+      images: [`${SITE_URL}/img/og-default.webp`],
     },
   };
 }

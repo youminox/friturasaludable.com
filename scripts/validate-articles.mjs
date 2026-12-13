@@ -21,7 +21,31 @@ const BANNED_PHRASES = [
   "título seo sugerido",
   "título seo:",
   "claro, aquí tienes",
+  "play on youtube",
+  "por supuesto, aquí tienes",
+  "bienvenidos a un viaje",
 ];
+
+const DANGLING_STOPWORDS = new Set([
+  "de", "la", "el", "que", "en", "y", "a", "o", "u", "e", "con", "sin", "para", "por",
+  "del", "al", "las", "los", "un", "una", "unos", "unas", "tu", "tus", "su", "sus",
+  "mi", "mis", "se", "ni", "como", "cómo", "mas", "más", "sobre", "entre", "hacia",
+  "hasta", "desde", "segun", "según", "ante", "bajo", "contra",
+]);
+
+function hasDanglingSeoTitle(st) {
+  const s = String(st || "").trim();
+  if (!s) return true;
+  if (/[:|,\-–—¡¿(]$/.test(s)) return true;
+  const opens = (s.match(/\(/g) || []).length;
+  const closes = (s.match(/\)/g) || []).length;
+  if (opens !== closes) return true;
+  const words = s.split(/\s+/).filter(Boolean);
+  const last = (words[words.length - 1] || "")
+    .replace(/^[^\wáéíóúñÁÉÍÓÚÑ]+|[^\wáéíóúñÁÉÍÓÚÑ]+$/g, "")
+    .toLowerCase();
+  return DANGLING_STOPWORDS.has(last);
+}
 
 function stripTags(html) {
   return String(html || "")
@@ -67,6 +91,31 @@ for (const { doc, src, file, bytes } of allDocs) {
   if (seenPaths.has(doc.path)) errors.push(`${tag}: duplicate path ${doc.path}`);
   seenPaths.add(doc.path);
 
+  if (seenSeoTitles.has((doc.seoTitle || "").toLowerCase())) {
+    errors.push(`${tag}: duplicate seoTitle "${doc.seoTitle}"`);
+  }
+  seenSeoTitles.add((doc.seoTitle || "").toLowerCase());
+  if (hasDanglingSeoTitle(doc.seoTitle)) {
+    errors.push(`${tag}: dangling or malformed seoTitle "${doc.seoTitle}"`);
+  }
+  if (seenDescs.has((doc.metaDescription || "").toLowerCase())) {
+    errors.push(`${tag}: duplicate metaDescription`);
+  }
+  seenDescs.add((doc.metaDescription || "").toLowerCase());
+
+  // Check banned phrases & vault-safe internal links across BOTH wp and new
+  const rawCheckText = `${doc.title || ""} ${doc.seoTitle || ""} ${doc.metaDescription || ""} ${doc.quickAnswer || ""} ${stripTags(doc.html)}`.toLowerCase();
+  for (const bp of BANNED_PHRASES) {
+    if (rawCheckText.includes(bp)) errors.push(`${tag}: contains banned phrase "${bp}"`);
+  }
+  const allHrefs = Array.from(String(doc.html || "").matchAll(/href=["'](\/[^"']+)["']/g)).map((m) => m[1]);
+  for (const h of allHrefs) {
+    const tgtRel = pathToRelease.get(h);
+    if (tgtRel && tgtRel > (doc.releaseAt || "2026-12-12")) {
+      errors.push(`${tag}: links to future vault URL ${h} (${tgtRel} > ${doc.releaseAt})`);
+    }
+  }
+
   if (src === "wp") {
     wpCount++;
   } else {
@@ -75,10 +124,6 @@ for (const { doc, src, file, bytes } of allDocs) {
 
     if (seenTitles.has(doc.title)) errors.push(`${tag}: duplicate title`);
     seenTitles.add(doc.title);
-    if (seenSeoTitles.has(doc.seoTitle)) errors.push(`${tag}: duplicate seoTitle`);
-    seenSeoTitles.add(doc.seoTitle);
-    if (seenDescs.has(doc.metaDescription)) errors.push(`${tag}: duplicate metaDescription`);
-    seenDescs.add(doc.metaDescription);
 
     // Total rendered word count (quickAnswer + keyPoints + comparison + products + html + faqs)
     const kpText = (doc.keyPoints || []).join(" ");
@@ -117,20 +162,6 @@ for (const { doc, src, file, bytes } of allDocs) {
     } else {
       if (doc.requiresImage) errors.push(`${tag}: requiresImage=true but image is null`);
       if (bytes >= 150 * 1000) errors.push(`${tag}: JSON payload >= 150 KB`);
-    }
-
-    const lowText = fullPlain.toLowerCase();
-    for (const bp of BANNED_PHRASES) {
-      if (lowText.includes(bp)) errors.push(`${tag}: contains banned phrase "${bp}"`);
-    }
-
-    // Check internal links in HTML do not leak into future vault releaseAt
-    const hrefs = Array.from(String(doc.html || "").matchAll(/href=["'](\/[^"']+)["']/g)).map((m) => m[1]);
-    for (const h of hrefs) {
-      const tgtRel = pathToRelease.get(h);
-      if (tgtRel && tgtRel > doc.releaseAt) {
-        errors.push(`${tag}: links to future vault URL ${h} (${tgtRel} > ${doc.releaseAt})`);
-      }
     }
   }
 }

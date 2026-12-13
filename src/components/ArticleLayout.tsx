@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import ReadingProgress from "@/components/ReadingProgress";
 import Breadcrumbs, { JsonLd } from "@/components/Breadcrumbs";
 import AmazonAffiliateBox from "@/components/AmazonAffiliateBox";
+import AdSenseInArticle from "@/components/AdSenseInArticle";
 import ArticleCard from "@/components/ArticleCard";
 import OpenChatButton from "@/components/OpenChatButton";
 import type { ArticleDoc, ArticleIndexEntry, Category } from "@/lib/content";
@@ -23,6 +24,14 @@ export default function ArticleLayout({
 }) {
   const canonicalUrl = `${SITE_URL}${article.path}`;
   const hasPhoto = Boolean(article.image?.src);
+  const articleSchemaImage =
+    hasPhoto && article.image
+      ? `${SITE_URL}${article.image.src}`
+      : `${SITE_URL}/img/og-default.webp`;
+  const recipeSchemaImage =
+    hasPhoto && article.image
+      ? `${SITE_URL}${article.image.src}`
+      : `${SITE_URL}/img/recipe-default.webp`;
 
   // Valid Spanish JSON-LD schemas (NO fake AggregateRating!)
   const schemas: Record<string, unknown>[] = [
@@ -45,9 +54,7 @@ export default function ArticleLayout({
         name: SITE_NAME,
         url: SITE_URL,
       },
-      ...(hasPhoto && article.image
-        ? { image: `${SITE_URL}${article.image.src}` }
-        : {}),
+      image: [articleSchemaImage],
     },
   ];
 
@@ -64,7 +71,7 @@ export default function ArticleLayout({
     });
   }
 
-  // Emit valid Recipe JSON-LD ONLY on genuine recipes in /recetas/ with real ingredients & steps
+  // Emit valid Recipe JSON-LD ONLY on genuine recipes in /recetas/ with real ingredients, steps & image
   if (
     article.category === "recetas" &&
     article.recipe &&
@@ -77,6 +84,14 @@ export default function ArticleLayout({
       name: article.title,
       description: article.metaDescription,
       inLanguage: "es",
+      datePublished: article.datePublished,
+      keywords: article.primaryKeyword,
+      author: {
+        "@type": "Organization",
+        name: `Equipo Editorial de ${SITE_NAME}`,
+        url: `${SITE_URL}/sobre-nosotros/`,
+      },
+      image: [recipeSchemaImage],
       prepTime: article.recipe.prepTime,
       cookTime: article.recipe.cookTime,
       totalTime: article.recipe.totalTime,
@@ -89,9 +104,21 @@ export default function ArticleLayout({
         position: i + 1,
         text: step,
       })),
-      ...(hasPhoto && article.image
-        ? { image: `${SITE_URL}${article.image.src}` }
-        : {}),
+    });
+  }
+
+  if (article.faqs && article.faqs.length > 0) {
+    schemas.push({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: article.faqs.map((faq) => ({
+        "@type": "Question",
+        name: faq.q,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: faq.a,
+        },
+      })),
     });
   }
 
@@ -257,6 +284,18 @@ export default function ArticleLayout({
           />
         )}
 
+        {/* Informational Upper Compact Amazon Recommendation Strip */}
+        {article.type === "informational" && article.products && article.products.length > 0 && (
+          <AmazonAffiliateBox
+            products={article.products.slice(0, 2)}
+            variant="compact"
+            heading="Equipamiento Clave para Esta Guía"
+          />
+        )}
+
+        {/* AdSense In-Article Unit 1 (Upper High-Viewability Position, verified slot 5970091293) */}
+        {!isVaultPreview && <AdSenseInArticle />}
+
         {/* Main Editorial Body */}
         <article
           className="article-prose"
@@ -270,6 +309,9 @@ export default function ArticleLayout({
             heading="Equipamiento Recomendado para Aplicar Esta Guía"
           />
         )}
+
+        {/* AdSense In-Article Unit 2 (Pre-FAQ High-Engagement Position, verified slot 5970091293) */}
+        {!isVaultPreview && <AdSenseInArticle />}
 
         {/* Interactive Calculator & AI Chat CTA */}
         <div className="my-8 rounded-2xl border border-[#e7dfd3] bg-[#f3ece1] p-5 sm:p-6 flex flex-wrap items-center justify-between gap-4">

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { SITE_NAME } from "@/lib/site";
+import SearchModal from "@/components/SearchModal";
 
 const NAV_ITEMS = [
   { href: "/freidoras-de-aire/", label: "Freidoras" },
@@ -41,12 +42,15 @@ export default function Header() {
           ))}
         </nav>
 
-        <Link
-          href="/calculadora-freidora-de-aire/"
-          className="inline-flex items-center gap-1.5 rounded-xl bg-[#c84b21] hover:bg-[#9a3412] px-3.5 py-2 text-xs sm:text-sm font-bold text-white transition-colors"
-        >
-          <span>⏱️ Conversor °C/°F</span>
-        </Link>
+        <div className="flex items-center gap-2">
+          <SearchModal />
+          <Link
+            href="/calculadora-freidora-de-aire/"
+            className="inline-flex items-center gap-1.5 rounded-xl bg-[#c84b21] hover:bg-[#9a3412] px-3 sm:px-3.5 py-2 text-xs sm:text-sm font-bold text-white transition-colors"
+          >
+            <span>⏱️ Conversor °C/°F</span>
+          </Link>
+        </div>
       </div>
 
       {/* Compact mobile horizontal nav bar */}

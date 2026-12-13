@@ -163,3 +163,8 @@ body {
     transition: none !important;
   }
 }
+
+/* Collapse unfilled AdSense units cleanly without empty gaps (CLS = 0) */
+ins.adsbygoogle[data-ad-status="unfilled"] {
+  display: none !important;
+}

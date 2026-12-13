@@ -143,7 +143,8 @@ if (smIndexRes) {
   const locs = Array.from(xml.matchAll(/<loc>([^<]+)<\/loc>/g)).map((m) => m[1]);
   console.log(`✓ /sitemap-index.xml returned ${locs.length} sub-sitemaps.`);
   const indexData = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "articles-index.json"), "utf8"));
-  const vaultPaths = new Set(indexData.filter((a) => a.seoStatus === "vault" && a.releaseAt > "2026-12-12").map((a) => a.path));
+  const todayIso = new Date().toISOString().slice(0, 10);
+  const vaultPaths = new Set(indexData.filter((a) => a.seoStatus === "vault" && a.releaseAt > todayIso).map((a) => a.path));
   let totalUrls = 0;
   for (const loc of locs) {
     const subPath = loc.replace(/^https?:\/\/[^/]+/, "");
