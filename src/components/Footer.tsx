@@ -11,8 +11,15 @@ export default function Footer() {
             Guías técnicas independientes sobre freidoras de aire, materiales libres de PFAS/teflón,
             tablas de tiempos y temperaturas °C/°F y recetas crujientes saludables.
           </p>
-          <p className="mt-3 text-xs text-stone-400">
-            Titular: <strong className="text-stone-200">{OWNER_NAME}</strong> · {OWNER_LOCATION} ·{" "}
+          <p className="mt-3 text-xs text-stone-300 leading-relaxed">
+            Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-amber-400 underline underline-offset-2 hover:text-amber-300"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . {OWNER_LOCATION} ·{" "}
             <a href={`mailto:${OWNER_EMAIL}`} className="underline hover:text-white">
               {OWNER_EMAIL}
             </a>
@@ -61,7 +68,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-stone-800 py-5 text-center text-xs text-stone-400 px-4">
-        © {new Date().getFullYear()} {SITE_NAME} ({OWNER_NAME}). En calidad de Afiliado de Amazon,
+        © {new Date().getFullYear()} {SITE_NAME}. En calidad de Afiliado de Amazon,
         obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables.
       </div>
     </footer>
