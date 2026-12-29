@@ -3,6 +3,7 @@ import { ADSENSE_CLIENT, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
 import ClientEffects from "@/components/ClientEffects";
 import ChatWidgetLoader from "@/components/ChatWidgetLoader";
 import "./globals.css";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -80,6 +81,7 @@ export default function RootLayout({
         {children}
         <ClientEffects />
         <ChatWidgetLoader />
+              <AmazonClickTracker />
       </body>
     </html>
   );
