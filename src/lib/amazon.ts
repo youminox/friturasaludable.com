@@ -75,6 +75,21 @@ export const FEATURED_AMAZON_CATALOG: Record<string, AmazonProductRecommendation
     queryUS: "Ninja Foodi DualZone Air Fryer DZ401 10qt",
     ctaLabel: "Ver oferta en Amazon",
   },
+  PHILIPS_AIRFRYER: {
+    id: "philips-airfryer-xxl",
+    badge: "🔥 Tecnología Rapid Air Estrella",
+    title: "Philips Airfryer Serie 3000 / 5000 XL 6.2 L",
+    subtitle: "Flujo de aire Rapid Air en estrella para un dorado uniforme con hasta un 90 % menos de grasa.",
+    features: [
+      "6.2 L de capacidad útil ideal para 3–5 raciones diarias",
+      "Tecnología Rapid Air patentada y limpieza rápida apta para lavavajillas",
+      "Fiabilidad histórica, control preciso de temperatura y baja emisión de olor",
+    ],
+    categoryType: "airfryer",
+    queryES: "Philips Airfryer 6.2L freidora de aire",
+    queryUS: "Philips Airfryer 6.2L XXL Rapid Air",
+    ctaLabel: "Ver precio en Amazon",
+  },
   GLASS_NO_PFAS: {
     id: "glass-air-fryer",
     badge: "🛡️ 100 % Libre de Teflón y PFAS",
@@ -146,3 +161,69 @@ export function inferRecommendationKey(text: string): keyof typeof FEATURED_AMAZ
   if (/spray|pulverizador|aceite|molde|papel|accesorio|rejilla|limpiar|resistencia/.test(low)) return "OIL_SPRAYER";
   return "TURBOBLAZE";
 }
+
+export interface StarAirFryerItem {
+  name: string;
+  badge?: string;
+  queryES: string;
+  queryUS: string;
+  specs?: Record<string, string>;
+  idealFor?: string;
+  summary?: string;
+  pros?: string[];
+  cons?: string[];
+  asin?: string;
+  image?: string;
+  ctaLabel?: string;
+}
+
+export const HOME_STAR_AIRFRYERS: StarAirFryerItem[] = [
+  {
+    name: FEATURED_AMAZON_CATALOG.TURBOBLAZE.title,
+    badge: FEATURED_AMAZON_CATALOG.TURBOBLAZE.badge,
+    queryES: FEATURED_AMAZON_CATALOG.TURBOBLAZE.queryES,
+    queryUS: FEATURED_AMAZON_CATALOG.TURBOBLAZE.queryUS,
+    idealFor: "2 a 5 personas · Silencio y precisión térmica",
+    summary: FEATURED_AMAZON_CATALOG.TURBOBLAZE.subtitle,
+    specs: {
+      Capacidad: "6 Litros",
+      Potencia: "1725 W Motor DC",
+      Rango: "30 °C – 230 °C",
+      Cesta: "Cuadrada antiadherente",
+    },
+    pros: FEATURED_AMAZON_CATALOG.TURBOBLAZE.features.slice(0, 2),
+    cons: ["Una sola cesta (para 2 platos distintos a la vez mejor Dual Zone)"],
+  },
+  {
+    name: FEATURED_AMAZON_CATALOG.DUAL_ZONE.title,
+    badge: FEATURED_AMAZON_CATALOG.DUAL_ZONE.badge,
+    queryES: FEATURED_AMAZON_CATALOG.DUAL_ZONE.queryES,
+    queryUS: FEATURED_AMAZON_CATALOG.DUAL_ZONE.queryUS,
+    idealFor: "Familias de 4–6 personas y batch cooking",
+    summary: FEATURED_AMAZON_CATALOG.DUAL_ZONE.subtitle,
+    specs: {
+      Capacidad: "9.5 L (2 × 4.75 L)",
+      Potencia: "2470 W Max Crisp",
+      Sincronía: "Sync & Match Finish",
+      Rango: "40 °C – 240 °C",
+    },
+    pros: FEATURED_AMAZON_CATALOG.DUAL_ZONE.features.slice(0, 2),
+    cons: ["Requiere algo más de ancho en la encimera (41.5 cm)"],
+  },
+  {
+    name: FEATURED_AMAZON_CATALOG.PHILIPS_AIRFRYER.title,
+    badge: FEATURED_AMAZON_CATALOG.PHILIPS_AIRFRYER.badge,
+    queryES: FEATURED_AMAZON_CATALOG.PHILIPS_AIRFRYER.queryES,
+    queryUS: FEATURED_AMAZON_CATALOG.PHILIPS_AIRFRYER.queryUS,
+    idealFor: "Uso diario intensivo y dorado muy uniforme",
+    summary: FEATURED_AMAZON_CATALOG.PHILIPS_AIRFRYER.subtitle,
+    specs: {
+      Capacidad: "6.2 Litros XL",
+      Flujo: "Rapid Air Estrella",
+      Limpieza: "Apta lavavajillas",
+      Control: "Digital táctil",
+    },
+    pros: FEATURED_AMAZON_CATALOG.PHILIPS_AIRFRYER.features.slice(0, 2),
+    cons: ["Diseño clásico ligeramente más profundo que modelos compactos"],
+  },
+];

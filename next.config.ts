@@ -26,6 +26,10 @@ const nextConfig: NextConfig = {
     deviceSizes: [400, 640, 828, 1080, 1200],
     imageSizes: [96, 128, 256, 384],
     minimumCacheTTL: 31536000,
+    remotePatterns: [
+      { protocol: "https", hostname: "m.media-amazon.com" },
+      { protocol: "https", hostname: "images-na.ssl-images-amazon.com" },
+    ],
   },
   async headers() {
     return [

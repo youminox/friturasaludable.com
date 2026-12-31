@@ -7,7 +7,9 @@ import OilVsAirSlider from "@/components/home/OilVsAirSlider";
 import CulinaryCounters from "@/components/home/CulinaryCounters";
 import ArticleCard from "@/components/ArticleCard";
 import AirFryerCalculator from "@/components/AirFryerCalculator";
+import AmazonAffiliateBox from "@/components/AmazonAffiliateBox";
 import { JsonLd } from "@/components/Breadcrumbs";
+import { HOME_STAR_AIRFRYERS } from "@/lib/amazon";
 import {
   getCategories,
   getFeaturedImageArticles,
@@ -59,6 +61,16 @@ export default function HomePage() {
           wpPreserved={wpCount}
           categoriesCount={categories.length}
         />
+
+        {/* Top 3 Star Air Fryers Showcase with Live Amazon ES Prices, Photos & Comparison Toggle */}
+        <section className="reveal mx-auto max-w-6xl px-4 pt-6 pb-2 sm:px-6">
+          <AmazonAffiliateBox
+            variant="showcase"
+            heading="Top 3 Freidoras de Aire Estrella en Amazon"
+            subheading="Cosori, Ninja y Philips: compara capacidades, características y precio actualizado en Amazon.es o Amazon.com."
+            products={HOME_STAR_AIRFRYERS}
+          />
+        </section>
 
         {/* Mandatory Home Photographic Gallery (exclusively verified < 100 KB WebP images, zero placeholders) */}
         {photoGallery.length > 0 && (
