@@ -16,25 +16,7 @@ export interface AmazonProductRecommendation {
 }
 
 export function detectAmazonRegion(): AmazonStoreRegion {
-  if (typeof window === "undefined") return "ES";
-  try {
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-    const lang = (navigator.language || "").toLowerCase();
-    if (
-      tz.startsWith("Europe/Madrid") ||
-      tz.startsWith("Atlantic/Canary") ||
-      tz.startsWith("Europe/") ||
-      lang === "es-es" ||
-      lang.startsWith("ca") ||
-      lang.startsWith("eu") ||
-      lang.startsWith("gl")
-    ) {
-      return "ES";
-    }
-    return "US";
-  } catch {
-    return "US";
-  }
+  return "ES";
 }
 
 export function buildAmazonSearchUrl(queryES: string, queryUS: string, region: AmazonStoreRegion): string {
